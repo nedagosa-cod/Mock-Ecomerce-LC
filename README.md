@@ -7,7 +7,7 @@ This repository showcases the frontend architecture of an online store designed 
 This is a high-fidelity representation of the store's frontend. A complete production system would require integration with a robust backend for inventory management, user authentication, and secure transactions.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/[TU_USUARIO_DE_GITHUB]/[TU_REPOSITORIO]/main/vista-principal.jpg" alt="MineaCraft Store - Main View" width="800">
+  <img src="https://raw.githubusercontent.com/nedagosa-cod/Mock-Ecomerce-LC/refs/heads/main/assets/oasiscrft1.png" alt="MineaCraft Store - Main View" width="800">
   <p><em>Main dashboard displaying thematic categories and featured products.</em></p>
 </div>
 
