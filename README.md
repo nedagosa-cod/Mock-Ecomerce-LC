@@ -36,6 +36,17 @@ This repository represents a conceptual frontend architecture. While not a fully
 
 ---
 
+## 🚀 Gallery
+
+<div align="center">
+  <img src="https://github.com/nedagosa-cod/Mock-Ecomerce-LC/blob/main/assets/oasiscrft2.png" alt="MineaCraft Store - Main View" width="400">
+  <img src="https://github.com/nedagosa-cod/Mock-Ecomerce-LC/blob/main/assets/oasiscrft3.png" alt="MineaCraft Store - Main View" width="400">
+  <p><em>Main dashboard displaying thematic categories and featured products.</em></p>
+</div>
+
+
+---
+
 ## 🚀 Local Environment Setup
 
 This repository serves as a visual and architectural mockup. For a local environment, the conceptual development flow would be:
